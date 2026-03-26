@@ -1,0 +1,196 @@
+<div class="bg-light min-vh-100 d-flex flex-column">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="#">
+      Mi Pagina Web
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-center">
+
+        <li class="nav-item">
+          <a class="nav-link" href="#about">Sobre mí</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#skills">Habilidades</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contacto</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-5 flex-grow-1" style="max-width: 900px;">
+
+  <!-- HEADER -->
+  <div class="text-center mb-5 fade-in">
+    
+    <%= image_tag "foto_edu.jpg", class: "rounded-circle shadow mb-3 profile-img" %>
+
+    <h1 class="fw-bold">Eduardo Andrés Ponce Riveros</h1>
+
+    <p class="text-muted fs-5">
+      Ingeniería Civil Industrial · Mención Finanzas · Cursando Último Año
+    </p>
+
+    <p class="text-secondary">Año de Ingreso a La Universidad de los Andes: 2021</p>
+
+  </div>
+
+  <!-- SOBRE MI -->
+  <div id="about" style="padding-top: 100px; margin-top: -100px;"></div>
+
+  <div class="card shadow-sm border-0 mb-4 fade-in">
+    <div class="card-body">
+      <h4 class="mb-3">Sobre mí</h4>
+      <p class="text-secondary">
+        Soy estudiante de Ingeniería Civil Industrial mención en finanzas cursando mi último año. 
+        En mis estudios he encontrado interés en el análisis de datos, la gestión financiera, la comida 
+        y el avance tecnológico. Además, tengo un especial cariño por los animales, especialmente los gatos y perros.
+      </p>
+    </div>
+  </div>
+
+  <!-- GITHUB -->
+  <div class="card shadow-sm border-0 mb-4 fade-in">
+    <div class="card-body">
+      <h4 class="mb-3">GitHub</h4>
+      <a href="https://github.com/eaponce1" target="_blank" rel="noopener noreferrer" class="btn btn-dark px-4">
+        Ver perfil
+      </a>
+    </div>
+  </div>
+
+  <!-- HABILIDADES -->
+  <div id="skills" style="padding-top: 100px; margin-top: -100px;"></div>
+
+  <div class="card shadow-sm border-0 mb-4 fade-in">
+    <div class="card-body">
+      <h4 class="mb-4">Habilidades</h4>
+
+      <p class="mb-1">Python</p>
+      <div class="progress mb-3">
+        <div class="progress-bar bg-dark" style="width: 35%"></div>
+      </div>
+
+      <p class="mb-1">SQL</p>
+      <div class="progress mb-3">
+        <div class="progress-bar bg-dark" style="width: 40%"></div>
+      </div>
+
+      <p class="mb-1">HTML/CSS</p>
+      <div class="progress mb-3">
+        <div class="progress-bar bg-dark" style="width: 30%"></div>
+      </div>
+
+      <p class="mb-1">Excel</p>
+      <div class="progress mb-3">
+        <div class="progress-bar bg-dark" style="width: 60%"></div>
+      </div>
+
+      <p class="mb-1">Inglés</p>
+      <div class="progress mb-3">
+        <div class="progress-bar bg-dark" style="width: 45%"></div>
+      </div>
+
+      <p class="mb-1">Español</p>
+      <div class="progress mb-3">
+        <div class="progress-bar bg-dark" style="width: 100%"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CONTACTO -->
+  <div id="contact" style="padding-top: 100px; margin-top: -100px;"></div>
+
+  <div class="card shadow-sm border-0 mb-4 fade-in">
+    <div class="card-body">
+      <h4 class="mb-3">Contacto</h4>
+
+      <p class="text-secondary mb-2"> Santiago, Chile</p>
+      <p class="text-secondary mb-2"> eaponce1@miuandes.cl</p>
+
+      <p class="text-secondary">
+         
+        <a href="https://www.linkedin.com/in/eduardoponceriveros" target="_blank">
+          LinkedIn
+        </a>
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-white text-center py-3 shadow-sm mt-5">
+  <small class="text-muted">
+     2026 Eduardo Ponce · Ingeniería Civil Industrial
+  </small>
+</footer>
+
+</div>
+
+<!-- ESTILOS -->
+<style>
+
+/* FOTO */
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+/* NAVBAR */
+.nav-link:hover {
+  color: #0a66c2 !important;
+}
+
+/* ANIMACIÓN */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CARDS (todas iguales ahora) */
+.card {
+  border-radius: 14px;
+}
+
+/* BARRAS */
+.progress {
+  height: 8px;
+  border-radius: 10px;
+}
+
+.progress-bar {
+  border-radius: 10px;
+}
+
+/* SCROLL */
+html {
+  scroll-behavior: smooth;
+}
+
+</style>
+  

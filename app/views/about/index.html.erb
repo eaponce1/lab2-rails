@@ -1,0 +1,71 @@
+<div class="container mt-5">
+
+  <!-- HEADER -->
+  <div class="text-center mb-5">
+    <h1 class="fw-bold text-dark">Eduardo Andrés Ponce Riveros</h1>
+    <p class="text-muted fs-5">
+      Ingeniería Civil Industrial · Mención Finanzas
+    </p>
+  </div>
+
+  <!-- SOBRE MI (toggle) -->
+  <div class="card shadow-sm mb-4 border-0">
+    <div class="card-body">
+      <h3 class="text-primary">Sobre mí</h3>
+
+      <button class="btn btn-outline-primary mt-2" onclick="toggleInfo()">
+        Mostrar / Ocultar información
+      </button>
+
+      <p id="info" class="text-secondary mt-3" style="display:none;">
+        Actualmente curso mi último año de Ingeniería Civil Industrial con mención en Finanzas.
+        Me interesa el análisis financiero, la toma de decisiones estratégicas y el uso de datos
+        para generar impacto real en las organizaciones.
+      </p>
+    </div>
+  </div>
+
+  <!-- HABILIDADES -->
+  <div class="card shadow-sm mb-4 border-0">
+    <div class="card-body">
+      <h3 class="text-primary mb-3">Habilidades</h3>
+
+      <span class="badge bg-dark me-2 mb-2">Excel</span>
+      <span class="badge bg-dark me-2 mb-2">Python</span>
+      <span class="badge bg-dark me-2 mb-2">Finanzas</span>
+      <span class="badge bg-dark me-2 mb-2">Data Analysis</span>
+
+      <div class="mt-3">
+        <button class="btn btn-success" onclick="mensaje()">
+          Ver mensaje
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACTO -->
+  <div class="card shadow-sm border-0">
+    <div class="card-body">
+      <h3 class="text-primary">Contacto</h3>
+      <p class="text-secondary">📍 Santiago, Chile</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+  function toggleInfo() {
+    const info = document.getElementById("info");
+    if (info.style.display === "none") {
+      info.style.display = "block";
+    } else {
+      info.style.display = "none";
+    }
+  }
+
+  function mensaje() {
+    alert("🚀 Vamos con todo en Ingeniería y Finanzas!");
+  }
+</script>
+
